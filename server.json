@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "ai.mappex/mappex-mcp",
+  "name": "ai.mappex/game-design-steam",
   "title": "Mappex \u2014 Game Design & Steam Research MCP Server",
   "description": "Game design & Steam research MCP: game breakdowns, player feedback, mechanics, publishers & docs.",
   "version": "1.0.0",
