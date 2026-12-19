@@ -1,5 +1,7 @@
 # Mappex MCP Server
 
+[![mcptry](https://mcptry.com/badge/ai.mappex/game-design-steam)](https://mcptry.com/servers/ai.mappex/game-design-steam)
+
 Hosted remote Streamable HTTP [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **Mappex** — the data-backed toolchain for game designers, producers, and studios.
 
 Give Claude Code, Claude Desktop, Cursor, Codex, VS Code, or Devin direct access to 
