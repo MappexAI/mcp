@@ -1,1 +1,38 @@
-# mcp
+# Mappex MCP Server
+
+Hosted remote Streamable HTTP [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **Mappex** — the data-backed toolchain for game designers, producers, and studios.
+
+Give Claude Code, Claude Desktop, Cursor, Codex, VS Code, or Devin direct access to shipped-game design evidence (system-level Steam reviews breakdown, design pillars, mechanic benchmarks, market analytics), PC publisher portfolios, as well as data from Mappex playtest simulator and analytics on your projects
+
+- **Endpoint:** `https://mappex.ai/api/mcp` (Streamable HTTP — no local server required)
+- **Docs & Overview:** https://mappex.ai/features/mcp
+- **Free Live Example:** [Nine Sols Full Analysis](https://mappex.ai/game/1809540/overview)
+- **Pricing:** New verified accounts start with **40 free trial credits** (40 MCP data calls). After that, 1 USD per 100 successful data calls (1 credit each). Setup, status checks, drafts, and previously purchased results are free.
+
+## Quick Setup (30 seconds)
+
+1. Create an API key at [mappex.ai/integrations/mcp](https://mappex.ai/integrations/mcp).
+2. Add the remote HTTP endpoint in your client:
+
+**Claude Code**
+```bash
+claude mcp add --transport http mappex "https://mappex.ai/api/mcp?api_key=YOUR_API_KEY"
+```
+
+**Codex CLI**
+```bash
+codex mcp add mappex --url "https://mappex.ai/api/mcp?api_key=YOUR_API_KEY"
+```
+
+**Cursor / Claude Desktop / VS Code / Windsurf (`mcp.json`)**
+```json
+{
+  "mcpServers": {
+    "mappex": {
+      "url": "https://mappex.ai/api/mcp?api_key=YOUR_API_KEY"
+    }
+  }
+}
+```
+
+3. Verify the connection with a free `get_mcp_status` call.
