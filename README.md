@@ -2,7 +2,11 @@
 
 Hosted remote Streamable HTTP [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **Mappex** — the data-backed toolchain for game designers, producers, and studios.
 
-Give Claude Code, Claude Desktop, Cursor, Codex, VS Code, or Devin direct access to shipped-game design evidence (system-level Steam reviews breakdown, design pillars, mechanic benchmarks, market analytics), PC publisher portfolios, as well as data from Mappex playtest simulator and analytics on your projects
+Give Claude Code, Claude Desktop, Cursor, Codex, VS Code, or Devin direct access to 
+- Shipped-game design evidence (system-level Steam reviews breakdown, design pillars, mechanic benchmarks, market analytics)
+- Game Idea Evaluation & Feature Research tools
+- PC publisher portfolios, deal terms, pitch intelligence and watchouts
+- Data from Mappex playtest simulator and analytics on your projects
 
 - **Endpoint:** `https://mappex.ai/api/mcp` (Streamable HTTP — no local server required)
 - **Docs & Overview:** https://mappex.ai/features/mcp
